@@ -1,0 +1,96 @@
+Sameer Sheikh
+Senior Data Scientist  |  Applied AI Engineer
+sameersheikh3999@gmail.com  |  +92 309 5374580  |  Islamabad, Pakistan  |  linkedin.com/in/sameersheikh  |  github.com/sameersheikh3999
+========================================================================
+
+PROFESSIONAL SUMMARY
+--------------------
+Senior Data Scientist and Applied AI Engineer with 4+ years of experience building end-to-end data pipelines, dashboards, predictive models, and AI-powered analytics systems across EdTech, FinTech, and impact analytics domains. Skilled in Python, SQL, BigQuery, Power BI, machine learning, and large language model applications including NL2SQL, RAG, and AI scoring workflows. Currently leading analytics at Taleemabad while completing an MS in Artificial Intelligence at NUST, with thesis research in deep learning-based breast cancer risk prediction using longitudinal medical imaging. Strong track record of translating complex datasets into decision-ready insights for policy, product, and operations stakeholders.
+
+TECHNICAL SKILLS
+----------------
+Languages: Python, SQL, JavaScript
+Machine Learning and AI: Machine Learning, Deep Learning, Scikit-learn, PyTorch, TensorFlow, Predictive Analytics, Statistical Modeling, A/B Testing, EDA, Feature Engineering, Classification, Regression, Clustering, Anomaly Detection
+Generative AI and LLMs: LLMs, RAG, NL2SQL, FAISS, Prompt Engineering, Semantic Search, LLaMA, Groq API, Gemma, Claude, Gemini
+Data Engineering: ETL Pipelines, Data Pipelines, BigQuery, PostgreSQL, MySQL, Google Cloud, Automation, Data Modeling
+BI and Visualization: Power BI, DAX, Looker Studio, Tableau, Data Visualization, Dashboard Design, KPI Reporting
+Frameworks and Tools: Pandas, NumPy, OpenCV, FastAPI, Flask, Streamlit, Docker, Git, GitHub, Jupyter Notebook
+Computer Vision and Medical AI: Computer Vision, Medical Imaging, Image Registration, Longitudinal Modeling, Risk Prediction, Model Calibration
+
+WORK EXPERIENCE
+---------------
+
+Senior Data Scientist
+Taleemabad / Orenda Project  |  Islamabad, Pakistan  |  Dec 2023 - Present
+  - Designed and maintained automated Power BI dashboards with DAX measures tracking teacher training, app usage, lesson-plan completion, and school-level performance across 300+ public schools in Pakistan, Tanzania, and Sri Lanka.
+  - Built Python and BigQuery ETL pipelines to automate ingestion, transformation, validation, and reporting of education, coaching, and engagement datasets at scale.
+  - Conducted advanced EDA and statistical impact analysis on ASER baseline and endline assessments to evaluate student learning outcomes and measure intervention effectiveness across regions.
+  - Developed an end-to-end NL2SQL system using LLaMA-70B, Groq API, and BigQuery with FAISS-based semantic retrieval, enabling non-technical staff to query organizational data in natural language.
+  - Built LLM-powered transcript scoring workflows to evaluate classroom observations against coaching quality frameworks; integrated local LLaMA and Gemma fallback to reduce cloud API costs.
+  - Performed teacher segmentation and behavioral analysis identifying training engagement patterns, lesson-plan adoption trends, and school-level performance gaps across six regions.
+  - Supported teacher promotion policy analytics including CGPA logic, ACR systems, student and teacher report cards, ranking algorithms, and data validation pipelines for government policy teams.
+  - Reduced manual reporting overhead by building reusable BigQuery pipelines and dashboard templates adopted across multiple education programs.
+
+Senior Data Analyst
+Hired International  |  Islamabad, Pakistan  |  Sep 2021 - Nov 2023
+  - Built automated ETL pipelines to clean, transform, and consolidate loan applicant, call center, marketing, and operations datasets for recurring business reporting.
+  - Developed executive Power BI dashboards with DAX to monitor loan applications, revenue trends, agent performance, and operational KPIs for senior leadership.
+  - Wrote optimized SQL queries for data extraction, KPI generation, transformation, and monthly reporting, improving report turnaround time.
+  - Conducted EDA and customer behavior analysis to identify key drivers of loan disbursements, repayment behavior, and marketing performance.
+  - Applied K-means clustering to segment call center agents by performance for targeted coaching; built logistic regression models for churn prediction and credit risk classification.
+
+AI and Data Science Consultant
+Freelance / Upwork  |  Remote  |  Sep 2020 - Present
+  - Delivered Power BI dashboards, Python automation scripts, SQL reporting pipelines, and machine learning models for clients across education, fintech, and operations verticals.
+  - Built NL2SQL workflows and AI-powered data assistant prototypes for non-technical business stakeholders; completed computer vision and deep learning projects for image classification.
+
+SELECTED PROJECTS
+-----------------
+
+Natural Language to SQL Analytics Assistant
+Stack: Python, LLaMA-70B, Groq API, BigQuery, FAISS, SQL
+  - Designed an end-to-end NL2SQL pipeline converting natural language questions into safe, executable SQL queries, enabling non-technical teams to independently query large organizational datasets.
+  - Implemented a FAISS vector database for schema embedding storage and semantic similarity search for context-aware table and column retrieval.
+  - Integrated a SQL validation and correction layer to enforce safe query patterns, handle edge cases, and improve execution reliability.
+
+RDF Education Impact Dashboard
+Stack: Power BI, BigQuery, SQL, Python, DAX
+  - Built a multi-region Power BI dashboard tracking coaching sessions, teacher engagement, lesson-plan completion, and student learning outcomes across Pakistan and international programs.
+  - Automated data refresh using BigQuery pipelines, enabling real-time visibility for field operations and policy decision-makers.
+
+Digital Coach AI Scoring Workflow
+Stack: Python, LLMs, LLaMA, Gemma, Groq API
+  - Developed a transcript-level AI scoring pipeline to evaluate classroom observations against structured teaching quality frameworks at scale.
+  - Combined rule-based and LLM scoring with local Gemma and LLaMA fallback, reducing cloud API costs while maintaining evaluation accuracy.
+
+Breast Cancer Risk Prediction (MS Research)
+Stack: PyTorch, Deep Learning, Medical Imaging, Python
+  - Built a longitudinal deep learning framework for breast cancer risk prediction using current and prior mammographic exams across 1-5 year prediction horizons.
+  - Designed multi-view fusion (CC + MLO), ROI-based modeling, bilateral analysis, and clinical variable integration (age, breast density).
+  - Performed race-stratified evaluation and zero-shot external validation on CSAW-CC to assess cross-site domain generalizability.
+
+RESEARCH EXPERIENCE
+-------------------
+
+MS AI Thesis Researcher
+NUST SEECS  |  Islamabad, Pakistan  |  Jan 2023 - Apr 2025
+Thesis: AI-Driven Early Breast Cancer Risk Prediction Using Longitudinal Mammograms
+  - Developed a deep learning framework for breast cancer risk prediction using current and prior mammograms with longitudinal image registration, alignment, and multi-view fusion (CC and MLO views).
+  - Designed global-local feature modeling, ROI extraction, bilateral analysis, and clinical variable extensions; conducted full ablation studies across all model components.
+  - Evaluated using C-index, AUC, Brier score, and calibration analysis; performed race-stratified subgroup analysis and zero-shot external validation on CSAW-CC for domain-shift assessment.
+
+EDUCATION
+---------
+
+MS Artificial Intelligence
+National University of Sciences and Technology (NUST SEECS)  |  Islamabad  |  Jan 2023 - Apr 2025
+  Thesis: AI-Driven Early Breast Cancer Risk Prediction Using Longitudinal Mammograms
+  Coursework: Machine Learning, Deep Learning, Artificial Intelligence, Big Data Analytics
+
+BE Mechatronics Engineering
+Air University  |  Islamabad  |  2017 - 2021
+  Relevant: Robotics, Control Systems, Embedded Systems, Automation, Programming, Engineering Mathematics
+
+CERTIFICATIONS
+--------------
+IBM Data Science Professional Certificate  -  Coursera / IBM

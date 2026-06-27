@@ -1,0 +1,60 @@
+ATS RESUME VERIFICATION REPORT
+==================================================
+
+FILES GENERATED
+------------------------------
+  ats_resume.pdf   - ReportLab PDF with real selectable text
+  ats_resume.docx  - Word document (python-docx)
+  ats_resume.txt   - Plain text
+
+ATS ISSUES FIXED
+------------------------------
+  1. Removed html2canvas image-based PDF export (was producing
+     rasterised pages with zero extractable text).
+  2. Replaced two-column sidebar layout with single-column flow.
+  3. Removed all icons, SVG graphics, and decorative elements.
+  4. Removed skill chips/tags - replaced with plain comma-separated text.
+  5. Built PDF with ReportLab Platypus using Helvetica (built-in PDF font)
+     - every character is a real PDF text glyph, not a pixel.
+  6. Used standard semantic section headings parseable by all ATS.
+  7. Bullet points use plain Unicode bullet (U+2022) in a Paragraph
+     flowable - fully selectable and copy-pasteable.
+  8. DOCX uses native Word paragraph/run structure - no text boxes.
+  9. TXT is 100% ASCII-safe plain text.
+
+TEXT EXTRACTION VERIFICATION (pypdf)
+------------------------------
+  Pages in PDF : 2
+  Characters   : 7908
+
+  [PASS]  Sameer Sheikh
+  [PASS]  Senior Data Scientist
+  [PASS]  Python
+  [PASS]  SQL
+  [PASS]  BigQuery
+  [PASS]  Power BI
+  [PASS]  Machine Learning
+  [PASS]  Work Experience
+  [PASS]  Education
+  [PASS]  Deep Learning
+  [PASS]  NL2SQL
+  [PASS]  ETL
+  [PASS]  FAISS
+  [PASS]  PyTorch
+  [PASS]  Docker
+
+  Result: 15/15 checks passed
+
+CONCLUSION
+------------------------------
+  All required keywords were successfully extracted from the PDF.
+  The PDF is fully ATS-readable with selectable, copyable text.
+
+HOW TO VERIFY MANUALLY
+------------------------------
+  1. Open ats_resume.pdf in any PDF reader.
+  2. Press Ctrl+A to select all text - if text highlights, it is
+     selectable (not image-based).
+  3. Press Ctrl+C and paste into Notepad - all text should appear.
+  4. Upload to https://resumeworded.com or https://jobscan.co to
+     confirm ATS compatibility score.

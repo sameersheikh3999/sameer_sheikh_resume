@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sameer Sheikh — Senior Data Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:   #1a2c4e;
+      --accent: #1a56a0;
+      --text:   #1f2937;
+      --muted:  #4b5563;
+      --light:  #6b7280;
+      --border: #cbd5e1;
+      --bg:     #e9edf2;
+    }
+
+    html { font-size: 10pt; }
+
+    body {
+      font-family: 'Inter', Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 32px 0 64px;
+      gap: 22px;
+    }
+
+    /* ── A4 page shell ── */
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      background: #fff;
+      padding: 13mm 17mm 11mm;
+      box-shadow: 0 4px 32px rgba(0,0,0,.13);
+    }
+
+    /* ── HEADER ── */
+    .hd-name {
+      font-size: 22pt;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -.2px;
+      line-height: 1.05;
+    }
+    .hd-title {
+      font-size: 10.5pt;
+      font-weight: 500;
+      color: var(--accent);
+      margin-top: 3px;
+    }
+    .hd-contact {
+      margin-top: 5px;
+      font-size: 8.6pt;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .hd-contact a { color: var(--muted); text-decoration: none; }
+    .divider-heavy {
+      border: none;
+      border-top: 2px solid var(--navy);
+      margin: 7px 0 0;
+    }
+
+    /* ── SECTION ── */
+    .section { margin-top: 9px; }
+
+    .sec-head {
+      font-size: 7.8pt;
+      font-weight: 700;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+      color: var(--navy);
+      border-bottom: 1.2px solid var(--border);
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+    }
+
+    /* ── SUMMARY ── */
+    .summary {
+      font-size: 8.7pt;
+      color: var(--muted);
+      line-height: 1.62;
+    }
+
+    /* ── SKILLS ── */
+    .skill-row {
+      font-size: 8.5pt;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .skill-row b {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* ── EXPERIENCE / RESEARCH ── */
+    .entry { margin-bottom: 9px; }
+    .entry:last-child { margin-bottom: 0; }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .entry-role {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .entry-org {
+      font-size: 8.8pt;
+      font-weight: 500;
+      color: var(--accent);
+    }
+    .entry-meta {
+      font-size: 8pt;
+      color: var(--light);
+      white-space: nowrap;
+      flex-shrink: 0;
+      text-align: right;
+    }
+    .entry-sub {
+      font-size: 8.4pt;
+      font-weight: 600;
+      color: var(--text);
+      margin: 3px 0 3px;
+    }
+    .blist {
+      margin-top: 4px;
+      padding-left: 13px;
+    }
+    .blist li {
+      font-size: 8.4pt;
+      color: var(--muted);
+      line-height: 1.54;
+      margin-bottom: 2.5px;
+    }
+    .blist li:last-child { margin-bottom: 0; }
+    .blist li::marker { color: var(--accent); }
+    .blist li b { color: var(--text); font-weight: 600; }
+
+    /* ── PROJECTS ── */
+    .proj { margin-bottom: 8px; }
+    .proj:last-child { margin-bottom: 0; }
+    .proj-head {
+      font-size: 8.8pt;
+      line-height: 1.4;
+    }
+    .proj-head b {
+      font-weight: 700;
+      color: var(--text);
+    }
+    .proj-head span {
+      font-size: 8pt;
+      color: var(--light);
+      font-style: italic;
+      margin-left: 5px;
+    }
+
+    /* ── EDUCATION ── */
+    .edu-entry { margin-bottom: 8px; }
+    .edu-entry:last-child { margin-bottom: 0; }
+    .edu-degree {
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .edu-school {
+      font-size: 8.8pt;
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .edu-date {
+      font-size: 8pt;
+      color: var(--light);
+    }
+    .edu-detail {
+      font-size: 8.3pt;
+      color: var(--muted);
+      line-height: 1.55;
+      margin-top: 2px;
+    }
+    .edu-detail b { color: var(--text); font-weight: 600; }
+
+    /* ── CERTIFICATIONS ── */
+    .cert {
+      font-size: 8.5pt;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .cert b { color: var(--text); font-weight: 600; }
+
+    /* ── PDF BUTTON ── */
+    .pdf-btn {
+      position: fixed;
+      top: 18px;
+      right: 20px;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 7px;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 2px 14px rgba(26,86,160,.38);
+      z-index: 9999;
+      transition: background .15s, transform .1s;
+      letter-spacing: .01em;
+    }
+    .pdf-btn:hover   { background: #0e3d78; transform: translateY(-1px); }
+    .pdf-btn:active  { transform: none; }
+    .pdf-btn:disabled { opacity: .6; cursor: wait; transform: none; }
+
+    /* ── PRINT ── */
+    @media print {
+      /*
+       * Strategy: dissolve the two screen ".page" divs → ONE continuous
+       * print flow. Let the browser fill each A4 sheet naturally.
+       *
+       * No forced page breaks at all — they always land in the wrong place
+       * because the browser's actual line-wrap metrics differ from any CSS
+       * estimate. Instead we only set:
+       *   • break-after:avoid on entry/project headers so a heading is
+       *     never stranded alone at the bottom of a page (orphan guard).
+       *   • break-inside:avoid on small self-contained blocks (proj, edu).
+       * Everything else flows freely and the browser finds the cleanest
+       * natural cut point between work-experience entries.
+       */
+      @page {
+        size: A4;
+        margin: 13mm 15mm 14mm;   /* extra 2 mm at bottom for the page number */
+
+        /* CSS page-number — replaces the browser footer once you uncheck
+           "Headers and footers" in the print dialog.
+           Supported in Chrome 131 +, Edge 131 +, Firefox. */
+        @bottom-right {
+          content: counter(page);
+          font-size: 8pt;
+          font-family: 'Inter', Arial, sans-serif;
+          color: #9ca3af;
+        }
+      }
+      html  { font-size: 10pt; }
+      body  { background: none; padding: 0; margin: 0; display: block; }
+
+      /* Preserve colours */
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      /* Dissolve .page wrappers — children flow into the print page */
+      .page { display: contents; }
+
+      /* Orphan guard: keep each entry/project header with its first bullet */
+      .entry-header  { break-after: avoid; page-break-after: avoid; }
+      .proj-head     { break-after: avoid; page-break-after: avoid; }
+
+      /* Small self-contained blocks — never split mid-item */
+      .proj      { break-inside: avoid; page-break-inside: avoid; }
+      .edu-entry { break-inside: avoid; page-break-inside: avoid; }
+
+      a { color: inherit !important; text-decoration: none !important; }
+      .pdf-btn { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════ PAGE 1 ══════════════════════════════ -->
+<div class="page">
+
+  <!-- HEADER -->
+  <header>
+    <div class="hd-name">Sameer Sheikh</div>
+    <div class="hd-title">Senior Data Scientist &nbsp;|&nbsp; Applied AI Engineer</div>
+    <div class="hd-contact">
+      sameersheikh3999@gmail.com &nbsp;&nbsp;|&nbsp;&nbsp; +92 309 5374580 &nbsp;&nbsp;|&nbsp;&nbsp; Islamabad, Pakistan
+      &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://linkedin.com/in/sameersheikh">linkedin.com/in/sameersheikh</a>
+      &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/sameersheikh3999">github.com/sameersheikh3999</a>
+    </div>
+    <hr class="divider-heavy" />
+  </header>
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <section class="section">
+    <div class="sec-head">Professional Summary</div>
+    <p class="summary">
+      Senior Data Scientist and Applied AI Engineer with 4+ years of experience building end-to-end data pipelines,
+      dashboards, predictive models, and AI-powered analytics systems across EdTech, FinTech, and impact analytics
+      domains. Skilled in Python, SQL, BigQuery, Power BI, machine learning, and large language model applications
+      including NL2SQL, RAG, and AI scoring workflows. Currently leading analytics at Taleemabad while completing an
+      MS in Artificial Intelligence at NUST, with thesis research in deep learning-based breast cancer risk prediction
+      using longitudinal medical imaging. Strong track record of translating complex datasets into decision-ready
+      insights for policy, product, and operations stakeholders.
+    </p>
+  </section>
+
+  <!-- TECHNICAL SKILLS -->
+  <section class="section">
+    <div class="sec-head">Technical Skills</div>
+    <p class="skill-row"><b>Languages:</b> Python, SQL, JavaScript</p>
+    <p class="skill-row"><b>Machine Learning &amp; AI:</b> Machine Learning, Deep Learning, Scikit-learn, PyTorch, TensorFlow, Predictive Analytics, Statistical Modeling, A/B Testing, EDA, Feature Engineering, Classification, Regression, Clustering, Anomaly Detection</p>
+    <p class="skill-row"><b>Generative AI &amp; LLMs:</b> LLMs, RAG, NL2SQL, FAISS, Prompt Engineering, Semantic Search, LLaMA, Groq API, Gemma, Claude, Gemini</p>
+    <p class="skill-row"><b>Data Engineering:</b> ETL Pipelines, Data Pipelines, BigQuery, PostgreSQL, MySQL, Google Cloud, Automation, Data Modeling</p>
+    <p class="skill-row"><b>BI &amp; Visualization:</b> Power BI, DAX, Looker Studio, Tableau, Data Visualization, Dashboard Design, KPI Reporting</p>
+    <p class="skill-row"><b>Frameworks &amp; Tools:</b> Pandas, NumPy, OpenCV, FastAPI, Flask, Streamlit, Docker, Git, GitHub, Jupyter Notebook</p>
+    <p class="skill-row"><b>Computer Vision &amp; Medical AI:</b> Computer Vision, Medical Imaging, Image Registration, Longitudinal Modeling, Risk Prediction, Model Calibration</p>
+  </section>
+
+  <!-- WORK EXPERIENCE -->
+  <section class="section">
+    <div class="sec-head">Work Experience</div>
+
+    <!-- Taleemabad -->
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-role">Senior Data Scientist</div>
+          <div class="entry-org">Taleemabad / Orenda Project &mdash; Islamabad, Pakistan</div>
+        </div>
+        <div class="entry-meta">Dec 2023 &ndash; Present</div>
+      </div>
+      <ul class="blist">
+        <li>Designed and maintained <b>automated Power BI dashboards with DAX measures</b> tracking teacher training, app usage, lesson-plan completion, and school-level performance across <b>300+ public schools</b> in Pakistan, Tanzania, and Sri Lanka.</li>
+        <li>Built <b>Python and BigQuery ETL pipelines</b> to automate ingestion, transformation, validation, and reporting of education, coaching, and engagement datasets at scale.</li>
+        <li>Conducted <b>advanced EDA and statistical impact analysis</b> on ASER baseline and endline assessments to evaluate student learning outcomes and measure intervention effectiveness across regions.</li>
+        <li>Developed an <b>end-to-end NL2SQL system</b> using LLaMA-70B, Groq API, and BigQuery with FAISS-based semantic retrieval, enabling non-technical staff to query organizational data in natural language.</li>
+        <li>Built <b>LLM-powered transcript scoring workflows</b> to evaluate classroom observations against coaching quality frameworks; integrated local LLaMA and Gemma fallback to reduce cloud API costs.</li>
+        <li>Performed <b>teacher segmentation and behavioral analysis</b> identifying training engagement patterns, lesson-plan adoption trends, and school-level performance gaps across six regions.</li>
+        <li>Supported <b>teacher promotion policy analytics</b> including CGPA logic, ACR systems, student and teacher report cards, ranking algorithms, and data validation pipelines for government policy teams.</li>
+        <li>Reduced manual reporting overhead by building <b>reusable BigQuery pipelines and dashboard templates</b> adopted across multiple education programs.</li>
+      </ul>
+    </div>
+
+    <!-- Hired International -->
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-role">Senior Data Analyst</div>
+          <div class="entry-org">Hired International &mdash; Islamabad, Pakistan</div>
+        </div>
+        <div class="entry-meta">Sep 2021 &ndash; Nov 2023</div>
+      </div>
+      <ul class="blist">
+        <li>Built <b>automated ETL pipelines</b> to clean, transform, and consolidate loan applicant, call center, marketing, and operations datasets for recurring business reporting.</li>
+        <li>Developed <b>executive Power BI dashboards with DAX</b> to monitor loan applications, revenue trends, agent performance, and operational KPIs for senior leadership.</li>
+        <li>Wrote <b>optimized SQL queries</b> for data extraction, KPI generation, transformation, and monthly reporting, improving report turnaround time.</li>
+        <li>Conducted <b>EDA and customer behavior analysis</b> to identify key drivers of loan disbursements, repayment behavior, and marketing performance.</li>
+        <li>Applied <b>K-means clustering</b> to segment call center agents by performance for targeted coaching; built <b>logistic regression models</b> for churn prediction and credit risk classification.</li>
+      </ul>
+    </div>
+
+    <!-- Freelance -->
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-role">AI &amp; Data Science Consultant</div>
+          <div class="entry-org">Freelance / Upwork &mdash; Remote</div>
+        </div>
+        <div class="entry-meta">Sep 2020 &ndash; Present</div>
+      </div>
+      <ul class="blist">
+        <li>Delivered <b>Power BI dashboards, Python automation scripts, SQL reporting pipelines, and machine learning models</b> for clients across education, fintech, and operations verticals.</li>
+        <li>Built <b>NL2SQL workflows and AI-powered data assistant prototypes</b> for non-technical business stakeholders; completed computer vision and deep learning projects for image classification clients.</li>
+      </ul>
+    </div>
+
+  </section>
+
+</div>
+
+<!-- ══════════════════════════════ PAGE 2 ══════════════════════════════ -->
+<div class="page">
+
+  <!-- SELECTED PROJECTS -->
+  <section class="section">
+    <div class="sec-head">Selected Projects</div>
+
+    <div class="proj">
+      <div class="proj-head"><b>Natural Language to SQL Analytics Assistant</b><span>Python, LLaMA-70B, Groq API, BigQuery, FAISS, SQL</span></div>
+      <ul class="blist">
+        <li>Designed an <b>end-to-end NL2SQL pipeline</b> converting natural language questions into safe, executable SQL queries, enabling non-technical teams to independently query large organizational datasets.</li>
+        <li>Implemented a <b>FAISS vector database</b> for schema embedding storage and semantic similarity search for context-aware table and column retrieval.</li>
+        <li>Integrated a <b>SQL validation and correction layer</b> to enforce safe query patterns, handle edge cases, and improve execution reliability.</li>
+      </ul>
+    </div>
+
+    <div class="proj">
+      <div class="proj-head"><b>RDF Education Impact Dashboard</b><span>Power BI, BigQuery, SQL, Python, DAX</span></div>
+      <ul class="blist">
+        <li>Built a <b>multi-region Power BI dashboard</b> tracking coaching sessions, teacher engagement, lesson-plan completion, and student learning outcomes across Pakistan and international programs.</li>
+        <li>Automated data refresh using <b>BigQuery pipelines</b>, enabling real-time visibility for field operations and policy decision-makers.</li>
+      </ul>
+    </div>
+
+    <div class="proj">
+      <div class="proj-head"><b>Digital Coach AI Scoring Workflow</b><span>Python, LLMs, LLaMA, Gemma, Groq API</span></div>
+      <ul class="blist">
+        <li>Developed a <b>transcript-level AI scoring pipeline</b> to evaluate classroom observations against structured teaching quality frameworks at scale.</li>
+        <li>Combined <b>rule-based and LLM scoring</b> with local Gemma and LLaMA fallback, reducing cloud API costs while maintaining evaluation accuracy.</li>
+      </ul>
+    </div>
+
+    <div class="proj">
+      <div class="proj-head"><b>Breast Cancer Risk Prediction (MS Research)</b><span>PyTorch, Deep Learning, Medical Imaging, Python</span></div>
+      <ul class="blist">
+        <li>Built a <b>longitudinal deep learning framework</b> for breast cancer risk prediction using current and prior mammographic exams across 1&ndash;5 year prediction horizons.</li>
+        <li>Designed <b>multi-view fusion (CC + MLO), ROI-based modeling, bilateral analysis</b>, and clinical variable integration (age, breast density).</li>
+        <li>Performed <b>race-stratified evaluation</b> and zero-shot external validation on CSAW-CC to assess cross-site domain generalizability.</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <!-- RESEARCH EXPERIENCE -->
+  <section class="section">
+    <div class="sec-head">Research Experience</div>
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-role">MS AI Thesis Researcher</div>
+          <div class="entry-org">NUST SEECS &mdash; Islamabad, Pakistan</div>
+        </div>
+        <div class="entry-meta">Jan 2023 &ndash; Apr 2025</div>
+      </div>
+      <div class="entry-sub">Thesis: AI-Driven Early Breast Cancer Risk Prediction Using Longitudinal Mammograms</div>
+      <ul class="blist">
+        <li>Developed a <b>deep learning framework</b> for breast cancer risk prediction using current and prior mammograms with longitudinal image registration, alignment, and multi-view fusion (CC and MLO views).</li>
+        <li>Designed <b>global-local feature modeling, ROI extraction, bilateral analysis</b>, and clinical variable extensions; conducted full ablation studies across all model components.</li>
+        <li>Evaluated using <b>C-index, AUC, Brier score, and calibration analysis</b>; performed race-stratified subgroup analysis and zero-shot external validation on CSAW-CC for domain-shift assessment.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section">
+    <div class="sec-head">Education</div>
+
+    <div class="edu-entry">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; gap:8px;">
+        <div>
+          <div class="edu-degree">MS Artificial Intelligence</div>
+          <div class="edu-school">National University of Sciences &amp; Technology (NUST SEECS) &mdash; Islamabad</div>
+        </div>
+        <div class="edu-date">Jan 2023 &ndash; Apr 2025</div>
+      </div>
+      <div class="edu-detail">
+        <b>Thesis:</b> AI-Driven Early Breast Cancer Risk Prediction Using Longitudinal Mammograms<br>
+        <b>Coursework:</b> Machine Learning, Deep Learning, Artificial Intelligence, Big Data Analytics
+      </div>
+    </div>
+
+    <div class="edu-entry">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; gap:8px;">
+        <div>
+          <div class="edu-degree">BE Mechatronics Engineering</div>
+          <div class="edu-school">Air University &mdash; Islamabad</div>
+        </div>
+        <div class="edu-date">2017 &ndash; 2021</div>
+      </div>
+      <div class="edu-detail">Robotics, Control Systems, Embedded Systems, Automation, Programming, Engineering Mathematics</div>
+    </div>
+
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section">
+    <div class="sec-head">Certifications</div>
+    <p class="cert"><b>IBM Data Science Professional Certificate</b> &mdash; Coursera / IBM</p>
+  </section>
+
+</div>
+
+<!-- ── Print-settings checklist modal ── -->
+<div id="printModal" style="
+  display:none; position:fixed; inset:0;
+  background:rgba(0,0,0,.45); z-index:99999;
+  align-items:center; justify-content:center;">
+  <div style="
+    background:#fff; border-radius:10px; padding:28px 30px 24px;
+    max-width:360px; width:calc(100% - 40px);
+    box-shadow:0 8px 40px rgba(0,0,0,.22);
+    font-family:'Inter',Arial,sans-serif;">
+    <div style="font-size:15px;font-weight:700;color:#1a2c4e;margin-bottom:5px;">
+      Before you save
+    </div>
+    <div style="font-size:12px;color:#6b7280;margin-bottom:16px;">
+      Set these three options in Chrome's print dialog:
+    </div>
+    <ol style="padding-left:18px;margin:0 0 22px;display:flex;flex-direction:column;gap:10px;">
+      <li style="font-size:13px;color:#1f2937;">
+        <b>Destination</b> &rarr; <span style="color:#1a56a0;">Save as PDF</span>
+      </li>
+      <li style="font-size:13px;color:#1f2937;">
+        <b>Margins</b> &rarr; <span style="color:#1a56a0;">None</span>
+      </li>
+      <li style="font-size:13px;color:#1f2937;">
+        <b>Uncheck</b> &rarr; <span style="color:#dc2626;font-weight:600;">Headers and footers</span>
+        <div style="font-size:11px;color:#9ca3af;margin-top:3px;line-height:1.5;">
+          Removes the file path &amp; date.<br>
+          Page number is still shown — added automatically by CSS.
+        </div>
+      </li>
+    </ol>
+    <div style="display:flex;gap:10px;">
+      <button onclick="closePrintModal()" style="
+        flex:1;padding:9px;border:1.5px solid #d1d5db;background:#fff;
+        border-radius:6px;font-size:13px;font-weight:500;
+        cursor:pointer;color:#4b5563;">
+        Cancel
+      </button>
+      <button onclick="confirmPrint()" style="
+        flex:2;padding:9px;background:#1a56a0;color:#fff;border:none;
+        border-radius:6px;font-size:13px;font-weight:600;cursor:pointer;">
+        Open Print Dialog
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ── Save as PDF button ── -->
+<button id="pdfBtn" class="pdf-btn" onclick="savePDF()">
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+    <polyline points="7 10 12 15 17 10"/>
+    <line x1="12" y1="15" x2="12" y2="3"/>
+  </svg>
+  Save as PDF
+</button>
+
+<script>
+function savePDF() {
+  document.getElementById('printModal').style.display = 'flex';
+}
+function closePrintModal() {
+  document.getElementById('printModal').style.display = 'none';
+}
+function confirmPrint() {
+  closePrintModal();
+  setTimeout(function() { window.print(); }, 80);
+}
+document.getElementById('printModal').addEventListener('click', function(e) {
+  if (e.target === this) closePrintModal();
+});
+</script>
+
+</body>
+</html>
